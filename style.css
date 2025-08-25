@@ -1,0 +1,15 @@
+.operator, .number, .empty{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    border-width: 0.5;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+button:nth-child(4){
+    font-size: 25px;
+    background-color: rgb(0, 119, 255);
+}
